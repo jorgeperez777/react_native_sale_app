@@ -1,0 +1,5 @@
+module.exports = {
+  ENV: 'development',
+  API_URL: 'http://localhost:4000',
+  API_KEY: '',
+};
